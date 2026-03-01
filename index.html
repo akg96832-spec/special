@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Ritika ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff4b5c, #ff758c);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 45px;
+        }
+
+        p {
+            font-size: 22px;
+            width: 70%;
+            margin: auto;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 25px;
+            background-color: white;
+            color: #ff4b5c;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff1e3c;
+            color: white;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>Ritika 💕</h1>
+    <p>
+        Jab se tum meri life me aayi ho,  
+        sab kuch thoda zyada special lagne laga hai.  
+        Tumhari smile meri favourite cheez hai 😊  
+        Stay with me always ❤️
+    </p>
+
+    <button onclick="showMessage()">Click Here Ritika 💖</button>
+</div>
+
+<audio id="romanticSong" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    function showMessage() {
+        document.getElementById("romanticSong").play();
+        alert("Ritika ❤️ I really like you... You mean a lot to me 💕");
+    }
+</script>
+
+</body>
+</html>
